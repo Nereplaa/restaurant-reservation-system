@@ -426,7 +426,7 @@ Main Python packages (see requirements.txt for complete list):
 
 ## License
 
-MIT License - See LICENSE file for details
+All rights reserved. See [LICENSE](../LICENSE).
 
 ## Support
 

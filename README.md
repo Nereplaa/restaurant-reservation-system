@@ -194,9 +194,13 @@ restaurant-reservation-system/
 
 ---
 
-## Lisans
+## Lisans ve Atıf
 
-MIT License - Detaylar için [LICENSE](LICENSE) dosyasına bakınız.
+Copyright (c) 2025-2026 Alperen Yağmur. **Tüm hakları saklıdır.**
+
+Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalanamaz, değiştirilemez, dağıtılamaz veya ticari amaçla kullanılamaz. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *restaurant-reservation-system*, https://github.com/Nereplaa/restaurant-reservation-system
 
 ---
 
