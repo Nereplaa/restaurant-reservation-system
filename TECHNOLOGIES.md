@@ -215,6 +215,3 @@ Yerel bilgisayarda çalışan yapay zeka modelleri için platformdur.
 | Vite | 5.0.10 |
 | Docker Compose | 3.8 |
 
----
-
-*Kocaeli Sağlık ve Teknoloji Üniversitesi - 2026*

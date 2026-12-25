@@ -2,20 +2,14 @@
 
 Yapay Zeka Destekli Restoran Rezervasyon Sistemi
 
-**Kocaeli Sağlık ve Teknoloji Üniversitesi**  
-Mühendislik ve Doğa Bilimleri Fakültesi  
-Bilgisayar/Yazılım Mühendisliği
-
 ## Proje Ekibi
 
-| İsim | Öğrenci No | Görev |
-|------|------------|-------|
-| Simanur Gürsoy | 230502027 | Raporlama, Dokümantasyon, Frontend |
-| Ebrar İkbal Karakuzu | 230502028 | Sunum, Görselleştirme, Frontend |
-| Alperen Yağmur | 250502015 | Backend, Frontend, Sistem Mimarisi |
-| Utku Daşar | 240502061 | Proje Takibi |
-
-**Ders Sorumlusu:** Dr. Öğr. Üyesi Elif Pınar Hacıbeyoğlu
+| İsim | Görev |
+|------|-------|
+| Simanur Gürsoy | Raporlama, Dokümantasyon, Frontend |
+| Ebrar İkbal Karakuzu | Sunum, Görselleştirme, Frontend |
+| Alperen Yağmur | Backend, Frontend, Sistem Mimarisi |
+| Utku Daşar | Proje Takibi |
 
 ---
 
@@ -202,6 +196,3 @@ Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalana
 
 İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *restaurant-reservation-system*, https://github.com/Nereplaa/restaurant-reservation-system
 
----
-
-*Kocaeli Sağlık ve Teknoloji Üniversitesi - 2026*

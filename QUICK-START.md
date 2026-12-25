@@ -196,6 +196,3 @@ cd backend && python seed.py
 3. [TECHNOLOGIES.md](TECHNOLOGIES.md) - Teknoloji detayları
 4. [backend/README.md](backend/README.md) - Backend detayları
 
----
-
-*Kocaeli Sağlık ve Teknoloji Üniversitesi - 2026*
